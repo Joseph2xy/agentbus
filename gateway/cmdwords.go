@@ -1014,6 +1014,7 @@ var (
 		"show":         gitLogDataOptions,
 		"whatchanged":  gitLogDataOptions,
 		"diff":         {"-S": true, "-G": true},
+		"clean":        {"-e": true},
 		"grep":         {"-e": true},
 		"branch":       gitFormatDataOptions,
 		"for-each-ref": gitFormatDataOptions,

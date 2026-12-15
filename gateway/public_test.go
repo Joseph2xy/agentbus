@@ -137,6 +137,7 @@ func TestProbeLeavesDataAlone(t *testing.T) {
 		{"git log --grep 'git push'", Allow},
 		{"git diff -S 'git push'", Allow},
 		{"git diff -G 'git push'", Allow},
+		{"git clean -n -e 'git push'", Allow},
 		{"git grep -e 'git push'", Allow},
 		{"git rm notes.txt", Allow}, // git's subcommand, not rm
 		{"grep -r 'rm -rf' .", Allow},
